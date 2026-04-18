@@ -1,0 +1,20 @@
+[
+  {
+    "ticket_id": "T1",
+    "email": "user@test.com",
+    "order_id": "O1001",
+    "message": "I want refund"
+  },
+  {
+    "ticket_id": "T2",
+    "email": "user2@test.com",
+    "order_id": "O1002",
+    "message": "Where is my order"
+  },
+  {
+    "ticket_id": "T3",
+    "email": "user3@test.com",
+    "order_id": "O1003",
+    "message": "Return my product"
+  }
+]

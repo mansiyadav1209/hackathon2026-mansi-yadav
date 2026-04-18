@@ -1,0 +1,156 @@
+[
+  {
+    "timestamp": "2026-04-18T14:14:13.916461",
+    "ticket_id": "T1",
+    "step": "ticket_received",
+    "status": "started",
+    "data": {
+      "ticket_id": "T1",
+      "email": "user@test.com",
+      "order_id": "O1001",
+      "message": "I want refund"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-04-18T14:14:13.916506",
+    "ticket_id": "T1",
+    "step": "planning",
+    "status": "success",
+    "data": {
+      "plan": [
+        "get_customer",
+        "get_order",
+        "check_refund_eligibility",
+        "issue_refund",
+        "send_reply"
+      ]
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-04-18T14:14:13.916517",
+    "ticket_id": "T1",
+    "step": "triage",
+    "status": "success",
+    "data": {
+      "priority": "high",
+      "confidence": 0.9
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-04-18T14:14:13.916527",
+    "ticket_id": "T1",
+    "step": "get_customer",
+    "status": "started",
+    "data": {
+      "attempt": 1
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-04-18T14:14:13.916542",
+    "ticket_id": "T1",
+    "step": "get_customer",
+    "status": "success",
+    "data": {
+      "email": "user@test.com",
+      "tier": "basic"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-04-18T14:14:13.916547",
+    "ticket_id": "T1",
+    "step": "get_order",
+    "status": "started",
+    "data": {
+      "attempt": 1
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-04-18T14:14:13.916561",
+    "ticket_id": "T1",
+    "step": "get_order",
+    "status": "success",
+    "data": {
+      "order_id": "O1001",
+      "status": "shipped",
+      "amount": 78
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-04-18T14:14:13.916564",
+    "ticket_id": "T1",
+    "step": "check_refund_eligibility",
+    "status": "started",
+    "data": {
+      "attempt": 1
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-04-18T14:14:13.916570",
+    "ticket_id": "T1",
+    "step": "check_refund_eligibility",
+    "status": "success",
+    "data": {
+      "eligible": false,
+      "reason": "Within return window"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-04-18T14:14:13.916573",
+    "ticket_id": "T1",
+    "step": "issue_refund",
+    "status": "started",
+    "data": {
+      "attempt": 1
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-04-18T14:14:13.916577",
+    "ticket_id": "T1",
+    "step": "issue_refund",
+    "status": "success",
+    "data": {
+      "refund": "success",
+      "amount": 100
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-04-18T14:14:13.916580",
+    "ticket_id": "T1",
+    "step": "send_reply",
+    "status": "started",
+    "data": {
+      "attempt": 1
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-04-18T14:14:13.916584",
+    "ticket_id": "T1",
+    "step": "send_reply",
+    "status": "success",
+    "data": {
+      "ticket_id": "T1",
+      "status": "sent"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-04-18T14:14:13.916587",
+    "ticket_id": "T1",
+    "step": "completed",
+    "status": "success",
+    "data": null,
+    "error": null
+  }
+]

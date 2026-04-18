@@ -1,0 +1,11 @@
+[
+  {
+    "ticket": {
+      "ticket_id": "T1",
+      "email": "user@test.com",
+      "order_id": "O1001",
+      "message": "I want refund"
+    },
+    "reason": "Forced failure for testing"
+  }
+]

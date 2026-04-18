@@ -1,0 +1,44 @@
+[
+  {
+    "ticket_id": "1",
+    "email": "abc@gmail.com",
+    "order_id": "odr1",
+    "message": "",
+    "status": "completed"
+  },
+  {
+    "ticket_id": "T1",
+    "email": "user@test.com",
+    "order_id": "O1001",
+    "message": "I want refund",
+    "status": "completed"
+  },
+  {
+    "ticket_id": "T1",
+    "email": "user@test.com",
+    "order_id": "O1001",
+    "message": "I want to return my order",
+    "status": "completed"
+  },
+  {
+    "ticket_id": "T1",
+    "email": "user@test.com",
+    "order_id": "O1001",
+    "message": "Where is my order?",
+    "status": "completed"
+  },
+  {
+    "ticket_id": "T1",
+    "email": "user@test.com",
+    "order_id": "O1001",
+    "message": "Tell me about product",
+    "status": "completed"
+  },
+  {
+    "ticket_id": "T1",
+    "email": "user@test.com",
+    "order_id": "O1001",
+    "message": "Something is wrong",
+    "status": "completed"
+  }
+]
